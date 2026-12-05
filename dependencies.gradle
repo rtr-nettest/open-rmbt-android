@@ -47,7 +47,7 @@ buildscript {
                 gson                : '2.14.0',          // latest stable; rel. ~2026 (<0.5y) — fresh
                 dnsjava             : '3.6.3',           // latest stable; rel. ~2025 (~1y)
                 paging              : '3.5.0',           // latest stable; rel. 2026-05 (<0.2y) — fresh
-                guava               : '33.4.8-android',  // latest -android; rel. 2025-04 (~1.2y)
+                guava               : '33.7.2-android',  // rel. 2026
                 joda_time           : '2.13.1',          // latest net.danlew:android.joda; rel. ~2025 (~1y)
                 splash_screen       : '1.0.1',           // latest STABLE; rel. 2022-11 (~3.6y) — old, 1.1.0 alpha
 
